@@ -1,11 +1,10 @@
-import React, { useEffect } from "react";
+import React from "react";
 import axios from "axios";
 import { useState } from "react";
-import { useEffect } from "react";
+
 function HomePage() {
-  const [data, setData] = useState([])
-  useEffect({},)
-  //  async function fetchData() {
+   const [data,setData]= useState([])
+   async function fetchData() {
      try {
        const data = await axios.get("https://jsonplaceholder.typicode.com/posts")
        //  console.log(data.data)
@@ -14,8 +13,7 @@ function HomePage() {
      } catch (error) {
       console.error(error.message)
      }
-   }
-  
+    }
   return (
     <>
       <h1>wel come to the home page </h1>
