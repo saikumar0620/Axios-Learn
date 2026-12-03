@@ -5,7 +5,7 @@ function HomePage() {
    const [data,setData]= useState([])
    async function fetchData() {
      try {
-       const data = await axios.get("https://jsonplaceholder.typicod.com/posts",{timeout:4000 })
+       const data = await axios.get("https://jsonplaceholder.typicode.com/posts",{timeout:4000 })
        //  console.log(data.data)
       //  console.log(data.status)
        setData(data.data)
