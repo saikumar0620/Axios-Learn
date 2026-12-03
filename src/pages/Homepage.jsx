@@ -6,8 +6,9 @@ function HomePage() {
    const [data,setData]= useState([])
    async function fetchData() {
      try {
-       const data = await axios.get("https://jsonplaceholder.typicode.com/posts")
+       const data = await axios.get("https://jsonplaceholder.typicode.com/posts",{timeout:4000 })
        //  console.log(data.data)
+       console.log(data.status)
        setData(data.data)
       
      } catch (error) {
@@ -16,7 +17,7 @@ function HomePage() {
     }
   return (
     <>
-      <h1>wel come to the home page </h1>
+      <h1> home page </h1>
       <button onClick={fetchData}> click Here</button>
       {
         data.map((post) => {
